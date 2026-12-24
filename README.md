@@ -12,8 +12,8 @@ My goal is to help small PisoNet owners innovate their business.
 
 | Project | Status | What it does | See it |
 |---|---|---|---|
-| Xeno PisoNet Manager | Live in 5 internet café branches, with 57 PCs | One coin slot and one main computer run every PC in a café | [Case study](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html), [technical notes](https://github.com/xeno014/owen.xenotechsolutions/blob/main/docs/xeno-pisonet-manager.md) |
-| XenoWiFi Vendo OS | Being built | Turns a small Orange Pi board into a coin-operated WiFi hotspot | [Video](https://xeno014.github.io/owen.xenotechsolutions/#wifi), [technical notes](https://github.com/xeno014/owen.xenotechsolutions/blob/main/docs/xenowifi-vendo-os.md) |
+| Xeno PisoNet Manager | Live in 5 internet café branches, with 57 PCs | One coin slot and one main computer run every PC in a café | [Preview](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html) |
+| XenoWiFi Vendo OS | Being built | Turns a small Orange Pi board into a coin-operated WiFi hotspot | [Video](https://xeno014.github.io/owen.xenotechsolutions/#wifi) |
 | XenoTech IP Monitor | Tested by me | Sends a Discord message when a network device goes offline | [Video](https://xeno014.github.io/owen.xenotechsolutions/#homelab), [code](https://github.com/xeno014/xnetwork.monitoring) |
 
 ## How I work
@@ -24,7 +24,7 @@ Some of my projects are LLM-assisted. An LLM writes most of the code under my di
 
 ## Why some code is private
 
-With the full code, another person could copy a whole system. So I keep the code of my products private, and show how they work with previews, short videos and a [case study](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html).
+With the full code, another person could copy a whole system. So I keep the code of my products private, and show what they do with short videos and a [preview](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html). If you want more details, [ask me](https://xeno014.github.io/owen.xenotechsolutions/#contact).
 
 ## What I offer
 
