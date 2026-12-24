@@ -4,7 +4,7 @@ I work in IT and systems development in South Cotabato, Philippines. I set up th
 
 My goal is to help small PisoNet owners innovate their business.
 
-**[See my portfolio](https://xeno014.github.io/owen.xenotechsolutions/)** · [Resume](https://xeno014.github.io/owen.xenotechsolutions/resume.html) · [Email](mailto:owen.ravina14@gmail.com) · [XenoTech Solutions on Facebook](https://www.facebook.com/XenoTechSolutionsOfficial)
+**[See my portfolio](https://xeno014.github.io/owen.xenotechsolutions/)** · [Ask for my resume](https://xeno014.github.io/owen.xenotechsolutions/resume.html) · [Email](mailto:owen.ravina14@gmail.com) · [XenoTech Solutions on Facebook](https://www.facebook.com/XenoTechSolutionsOfficial)
 
 [![Xeno PisoNet Manager: the player picks a PC and inserts a coin. Sample data.](https://xeno014.github.io/owen.xenotechsolutions/video/pisonet.jpg)](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html)
 
