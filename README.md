@@ -1,6 +1,6 @@
 # Owen Lourd L. Ravina
 
-I'm an IT specialist in Polomolok, South Cotabato, Philippines. I build networks, software and automations that work together.
+I work in IT and systems development in South Cotabato, Philippines. I set up the network, connect the hardware, build the software and automate the work around it.
 
 My goal is to help small PisoNet owners innovate their business.
 
@@ -10,17 +10,17 @@ My goal is to help small PisoNet owners innovate their business.
 
 ## Projects
 
-| Project | Status | What it does |
-|---|---|---|
-| [Xeno PisoNet Manager](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html) | Live in 5 internet café branches, with 57 PCs | One coin slot and one main computer run every PC in a café |
-| [XenoWiFi Vendo OS](https://xeno014.github.io/owen.xenotechsolutions/#wifi) | Being built | Turns a small Orange Pi board into a coin-operated WiFi hotspot |
-| [XenoTech IP Monitor](https://github.com/xeno014/xnetwork.monitoring) | Tested by me, code is public | Sends a Discord message when a network device goes offline |
+| Project | Status | What it does | See it |
+|---|---|---|---|
+| Xeno PisoNet Manager | Live in 5 internet café branches, with 57 PCs | One coin slot and one main computer run every PC in a café | [Case study](https://xeno014.github.io/owen.xenotechsolutions/pisonet.html), [technical notes](https://github.com/xeno014/owen.xenotechsolutions/blob/main/docs/xeno-pisonet-manager.md) |
+| XenoWiFi Vendo OS | Being built | Turns a small Orange Pi board into a coin-operated WiFi hotspot | [Video](https://xeno014.github.io/owen.xenotechsolutions/#wifi), [technical notes](https://github.com/xeno014/owen.xenotechsolutions/blob/main/docs/xenowifi-vendo-os.md) |
+| XenoTech IP Monitor | Tested by me | Sends a Discord message when a network device goes offline | [Video](https://xeno014.github.io/owen.xenotechsolutions/#homelab), [code](https://github.com/xeno014/xnetwork.monitoring) |
 
 ## How I work
 
 I build things that work and help. AI is a tool to use, not something to rely on completely. Human judgment is the key.
 
-Some of my projects are LLM-assisted. An LLM writes most of the code under my direction. I set the requirements, review the code, check the database records, test on real PCs and hardware, and deploy.
+Some of my projects are LLM-assisted. An LLM writes most of the code under my direction. The architecture and security are fully mine: I study each part by hand first and weigh the pros and cons. I also set the requirements, review the code, check the database records, test on real PCs and hardware, and deploy.
 
 ## Why some code is private
 
