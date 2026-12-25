@@ -4,7 +4,7 @@ I work in IT and systems development in South Cotabato, Philippines. I set up th
 
 My goal is to help small PisoNet owners innovate their business.
 
-**[See my portfolio](https://owen-xenotechsolutions.pages.dev/)** · [Ask for my resume](https://owen-xenotechsolutions.pages.dev/resume) · [Email](mailto:owen.ravina14@gmail.com) · [XenoTech Solutions on Facebook](https://www.facebook.com/XenoTechSolutionsOfficial)
+**[See my portfolio](https://owen-xenotechsolutions.pages.dev/)** · [How I build and test](https://owen-xenotechsolutions.pages.dev/engineering) · [Get my resume](https://owen-xenotechsolutions.pages.dev/resume) · [Email](mailto:owen.ravina14@gmail.com) · [XenoTech Solutions on Facebook](https://www.facebook.com/XenoTechSolutionsOfficial)
 
 [![Xeno PisoNet Manager: the player picks a PC and inserts a coin. Sample data.](https://owen-xenotechsolutions.pages.dev/video/pisonet.jpg)](https://owen-xenotechsolutions.pages.dev/pisonet)
 
@@ -14,7 +14,7 @@ My goal is to help small PisoNet owners innovate their business.
 |---|---|---|---|
 | Xeno PisoNet Manager | Live in 5 internet café branches, with 57 PCs | One coin slot and one main computer run every PC in a café | [Preview](https://owen-xenotechsolutions.pages.dev/pisonet) |
 | XenoWiFi Vendo OS | Being built | Turns a small Orange Pi board into a coin-operated WiFi hotspot | [Video](https://owen-xenotechsolutions.pages.dev/#wifi) |
-| XenoTech IP Monitor | Tested by me | Sends a Discord message when a network device goes offline | [Video](https://owen-xenotechsolutions.pages.dev/#homelab), [code](https://github.com/xeno014/xnetwork.monitoring) |
+| XenoTech IP Monitor | Tested by me | Sends a Discord message when a network device goes offline | [Video](https://owen-xenotechsolutions.pages.dev/#homelab), [code](https://github.com/xeno014/xnetwork.monitoring), [code guide](https://github.com/xeno014/xnetwork.monitoring/blob/main/docs/CODE_GUIDE.md) |
 
 ## How I work
 
@@ -24,7 +24,7 @@ Some of my projects are LLM-assisted. An LLM writes most of the code under my di
 
 ## Why some code is private
 
-With the full code, another person could copy a whole system. So I keep the code of my products private, and show what they do with short videos and a [preview](https://owen-xenotechsolutions.pages.dev/pisonet). If you want more details, [ask me](https://owen-xenotechsolutions.pages.dev/#contact).
+With the full code, another person could copy a whole system. So I keep the code of my products private, and show a [preview](https://owen-xenotechsolutions.pages.dev/pisonet) and a [simplified architecture, database, test report and three problems I solved](https://owen-xenotechsolutions.pages.dev/engineering). If you want more details, [ask me](https://owen-xenotechsolutions.pages.dev/#contact).
 
 ## What I offer
 
